@@ -1,10 +1,11 @@
 {
     "name": "@uvarovag/eslint-config-feature-sliced-flat",
-    "version": "1.0.11",
+    "version": "1.0.12",
     "description": "@feature-sliced/eslint-config adapter for ESLint 9 Flat Config",
     "main": "eslint.config.js",
     "type": "module",
     "scripts": {
+        "test": "node --input-type=module -e \"await import('./eslint.config.js')\"",
         "fix": "prettier --write '**/*.{ts,tsx,js,json,css,html,md}'",
         "deploy": "npm publish",
         "prepare": "husky"
@@ -30,15 +31,21 @@
     },
     "dependencies": {
         "@feature-sliced/eslint-config": "^0.1.1",
-        "eslint-plugin-boundaries": "^5.0.1",
-        "eslint-plugin-import": "^2.31.0"
+        "eslint-plugin-boundaries": "^5.4.0",
+        "eslint-plugin-import": "^2.32.0"
     },
     "devDependencies": {
-        "@uvarovag/prettier-config": "^1.0.6",
+        "@uvarovag/prettier-config": "^1.0.7",
         "husky": "^9.1.7",
-        "prettier": "^3.4.1"
+        "prettier": "^3.10.2"
     },
     "peerDependencies": {
         "eslint": "^9.20.1"
-    }
+    },
+    "exports": {
+        ".": "./eslint.config.js"
+    },
+    "files": [
+        "eslint.config.js"
+    ]
 }

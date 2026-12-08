@@ -18,7 +18,6 @@ export const importOrderFlat = {
 
 export const layersSlicesFlat = {
     files: ['**/*.{js,ts,jsx,tsx}'],
-    ...boundaries.configs.recommended,
     plugins: {
         boundaries,
     },
